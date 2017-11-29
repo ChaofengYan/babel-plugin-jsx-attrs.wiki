@@ -1,0 +1,1 @@
+<font color="green">This is footer!</font>
